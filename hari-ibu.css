@@ -496,3 +496,7 @@ input:focus {
     max-height: 50vh;
   }
 
+  .flower-image-wrap {
+    max-width: 230px;
+  }
+}
