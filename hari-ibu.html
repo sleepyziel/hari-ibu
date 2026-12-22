@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Ibu ♡</title>
+  <link rel="stylesheet" href="hari-ibu.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="background-glow"></div>
+
+  <main class="site-container">
+
+    <!-- STATUS MUSIK -->
+    <div class="music-status" id="musicStatus">♡ musik menunggu</div>
+
+    <!-- HALAMAN 1: KODE RAHASIA -->
+    <section class="page active" id="opening">
+      <div class="content-card">
+        <div class="small-flower">✿</div>
+        <p class="eyebrow">SPECIAL SURPRICE BUAT BUNDA LINA</p>
+        <h1>Ada sesuatu<br>yang nunggu buat dibukaa</h1>
+        <p class="description">
+          Tapi sebelum itu, tebak dulu kode nya
+        </p>
+
+        <div class="password-box">
+          <input
+            type="password"
+            id="passwordInput"
+            placeholder="Masukkan kode"
+            autocomplete="off"
+          >
+          <button class="main-button" id="unlockButton">Buka ♡</button>
+          <p class="hint" id="codeHint"></p>
+          <p class="error-message" id="errorMessage"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 2: AMPLOP -->
+    <section class="page" id="envelopePage">
+      <div class="content-card">
+        <p class="eyebrow">SEBUAH SURAT KHUSUS</p>
+        <h2>Ada kiriman buat bunda lina</h2>
+        <p class="description">
+          Seseorang menyiapkan sesuatu yang istimewa.
+        </p>
+
+        <button class="envelope-button" id="openEnvelope">
+          <span class="envelope-heart">♡</span>
+          <span class="envelope-flap"></span>
+          <span class="envelope-body"></span>
+        </button>
+
+        <p class="hint">Ketuk amplop untuk membukanya</p>
+      </div>
+    </section>
+
+    <!-- HALAMAN 3: GAMBAR BUNGA -->
+    <section class="page" id="bouquetPage">
+      <div class="content-card">
+        <p class="eyebrow"> AS BEUTIFUL AS U :> </p>
+        <h2>Bunga cantikk ♡</h2>
+        <p class="description">
+          Seperti bunga ini, semoga hari-hari bunda selalu mekar dan penuh bahagia.
+        </p>
+
+        <!--
+          GANTI GAMBAR DI SINI:
+          taruh file gambarmu di folder assets/ lalu sesuaikan nama file-nya.
+          Boleh gambar bunga atau foto kalian berdua.
+        -->
+        <div class="flower-image-wrap" id="bouquetScene">
+          <img
+            src="assets/bunga.png"
+            alt="Bunga untuk Ibu"
+            class="flower-image"
+            id="flowerImage"
+          >
+          <div class="flower-fallback" id="flowerFallback">✿</div>
+        </div>
+
+        <p class="hint" id="bloomCaption">
+          khusus buat bunda ♡
+        </p>
+
+        <button class="main-button" id="toSong">Listen this song ♡</button>
+      </div>
+    </section>
+
+    <!-- HALAMAN 4: LAGU -->
+    <section class="page" id="songPage">
+      <div class="content-card song-card">
+        <p class="eyebrow">SONG FOR U</p>
+        <h2>Sebelum membaca surat...</h2>
+
+        <p class="description">
+          Ada sebuah lagu yang ingin kuputar.
+        </p>
+
+        <div class="vinyl-area">
+          <div class="vinyl-record" id="vinylRecord">
+            <div class="vinyl-label"><span>♡</span></div>
+          </div>
+          <div class="vinyl-shadow"></div>
+        </div>
+
+        <p class="song-title" id="songTitle"></p>
+        <p class="song-artist" id="songArtist"></p>
+
+        <button class="main-button play-button" id="playSongButton">
+          ▶ Putar Lagu
+        </button>
+
+        <button class="secondary-button" id="toGreeting">
+          Lanjut →
+        </button>
+
+        <p class="hint" id="songMessage">
+          Nikmati pelan-pelan ya, ndaa ♡
+        </p>
+      </div>
+    </section>
+
+    <!-- HALAMAN 5: UCAPAN -->
+    <section class="page" id="greetingPage">
+      <div class="content-card">
+        <p class="eyebrow">22 DESEMBER · HARI IBU</p>
+
+        <div class="greeting-decoration">💐</div>
+
+        <h1>Selamat Hari Ibu<span id="recipientHeading"></span>!</h1>
+
+        <p class="description">
+          Terima kasih untuk setiap doa, pelukan, dan kasih sayang
+          yang tak pernah berhenti mengalir.
+        </p>
+
+        <button class="main-button" id="toLetter">Baca Suratnya ♡</button>
+      </div>
+    </section>
+
+    <!-- HALAMAN 6: SURAT (BISA DI-SCROLL) -->
+    <section class="page" id="letterPage">
+      <div class="letter-card">
+        <p class="eyebrow">SEPENGGAL KATA DARI HATI</p>
+
+        <div class="letter-paper" id="letterPaper">
+          <div class="letter-flower">✿</div>
+
+          <h2 id="letterDear"></h2>
+
+          <p id="typedLetter" class="typed-letter"></p>
+
+          <p id="letterSignature" class="letter-signature"></p>
+        </div>
+
+        <p class="hint scroll-hint">scroll suratnyaa </p>
+
+        <button class="main-button" id="toFinal">Satu Hal Terakhir ♡</button>
+      </div>
+    </section>
+
+    <!-- HALAMAN 7: PENUTUP -->
+    <section class="page" id="finalPage">
+      <div class="content-card">
+        <div class="final-heart">♡</div>
+
+        <p class="eyebrow">last but not least</p>
+
+        <h1>some word for u :3</h1>
+
+        <p class="description">
+          bundaa adalah rumah paling hangat yang pernah ada.
+          Semoga bunda selalu sehat, panjang umur, bahagia, dan dikelilingi orang-orang yang menyayangi bunda.
+        </p>
+
+        <p class="final-message">Selamat Hari Ibu! ♡</p>
+
+        <button class="secondary-button" id="restartButton">
+          Ulangi dari awal ↺
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <audio id="momSong" src="assets/lagu.mp4" preload="auto"></audio>
+
+  <script src="hari-ibu.js"></script>
+</body>
+</html>
