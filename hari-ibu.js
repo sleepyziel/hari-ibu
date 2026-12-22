@@ -259,7 +259,3 @@ document.getElementById("restartButton").addEventListener("click", () => {
 
   clearInterval(typingInterval);
 
-  passwordInput.value = "";
-
-  showPage("opening");
-});
